@@ -23,6 +23,7 @@ Je **livre** des produits web full-stack *et* j'**opère** l'infrastructure tél
 - 💻 **Full-stack JS** — React 19, Next.js, TypeScript, Node.js, Express, MongoDB, PostgreSQL, Prisma — de l'UI au déploiement
 - 🛠 **DevOps** — Docker Compose, Nginx (SSL/TLS, load balancing), stack Cloudflare (Workers, D1, R2), bases Kubernetes
 - 👥 Actuellement **lead d'une équipe logiciel** @ Colabing Group — plateforme livrée de bout en bout jusqu'en production
+- 🧾 **Collaboration Top Info** — Project Manager, Architecte, Testeur & Reviewer sur des plateformes de **facturation et de certification électronique SFEC** (facturation multi-client, certification de factures et de quittances, paiements, exports PDF)
 
 ## 🚀 Projets phares
 
@@ -32,6 +33,7 @@ Je **livre** des produits web full-stack *et* j'**opère** l'infrastructure tél
 | [momo-calc](https://momo-calc.getcongo.com/) | Calculateur de frais Mobile Money Congo (MTN MoMo & Airtel Money) | Web · SEO | [🔗 demo](https://momo-calc.getcongo.com/) |
 | [expense-manager](https://github.com/SnackeyesD/expense-manager) | Gestionnaire de finances personnelles full-stack | React · Express · Prisma · PostgreSQL · Docker | — |
 | [congo-cow](https://github.com/SnackeyesD/congo-cow) | Plateforme de gestion de collaborateurs (RBAC, audit) | Node.js · Express · Prisma · Arcjet · PostgreSQL | — |
+| 🏢 **Top Info — Facturation & Certification SFEC** | Plateformes de facturation et de certification électronique certifiées SFEC (facturation multi-client, certification de factures/quittances, paiements) | Node.js · Express · Python/FastAPI · Laravel · MySQL · SQLite · Oracle · Docker · API SFEC | *collaboration* |
 | 🚧 EduTalent (Talenter App) | SaaS EdTech — transformer les données scolaires en opportunités de carrière pour lycéens africains | Node.js · Express · TypeScript · Prisma · React · Redis | *en développement* |
 | [FoncierChain](https://github.com/SnackeyesD/FoncierChain) | Registre foncier sur blockchain (marché africain 🇫🇷) | React · Vite · Web3 | 🚧 *en développement* |
 
@@ -68,6 +70,7 @@ I **ship** full-stack web products *and* I **operate** the telecom infrastructur
 - 💻 **Full-stack JS** — React 19, Next.js, TypeScript, Node.js, Express, MongoDB, PostgreSQL, Prisma — from UI to deploy
 - 🛠 **DevOps** — Docker Compose, Nginx (SSL/TLS, load balancing), Cloudflare stack (Workers, D1, R2), Kubernetes basics
 - 👥 Currently **leading a software team** @ Colabing Group — shipped our platform end-to-end to production
+- 🧾 **Top Info collaboration** — Project Manager, Architect, Tester & Reviewer on **SFEC electronic billing and certification platforms** (multi-client invoicing, invoice and receipt certification, payments, PDF exports)
 
 ## 🚀 Featured Projects
 
@@ -77,6 +80,7 @@ I **ship** full-stack web products *and* I **operate** the telecom infrastructur
 | [momo-calc](https://momo-calc.getcongo.com/) | Mobile Money fees calculator for Congo (MTN MoMo & Airtel Money) | Web · SEO | [🔗 demo](https://momo-calc.getcongo.com/) |
 | [expense-manager](https://github.com/SnackeyesD/expense-manager) | Full-stack personal finance manager | React · Express · Prisma · PostgreSQL · Docker | — |
 | [congo-cow](https://github.com/SnackeyesD/congo-cow) | Collaborators management platform (RBAC, audit) | Node.js · Express · Prisma · Arcjet · PostgreSQL | — |
+| 🏢 **Top Info — Billing & SFEC Certification** | SFEC-certified electronic billing and certification platforms (multi-client invoicing, invoice/receipt certification, payments) | Node.js · Express · Python/FastAPI · Laravel · MySQL · SQLite · Oracle · Docker · SFEC API | *collaboration* |
 | 🚧 EduTalent (Talenter App) | EdTech SaaS turning school data into career opportunities for African high-school students | Node.js · Express · TypeScript · Prisma · React · Redis | *in development* |
 | [FoncierChain](https://github.com/SnackeyesD/FoncierChain) | Land registry on blockchain (🇫🇷 African market) | React · Vite · Web3 | 🚧 *in development* |
 
